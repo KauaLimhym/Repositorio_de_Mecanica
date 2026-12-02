@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MecanicaSistema_KIO/1.0.0": {
+        "runtime": {
+          "MecanicaSistema_KIO.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MecanicaSistema_KIO/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
