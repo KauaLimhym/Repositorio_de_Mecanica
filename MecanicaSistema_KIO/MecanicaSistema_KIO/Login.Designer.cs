@@ -48,14 +48,14 @@
             // 
             txtLogin.Location = new Point(180, 93);
             txtLogin.Name = "txtLogin";
-            txtLogin.Size = new Size(100, 23);
+            txtLogin.Size = new Size(186, 23);
             txtLogin.TabIndex = 1;
             // 
             // txtSenha
             // 
             txtSenha.Location = new Point(180, 122);
             txtSenha.Name = "txtSenha";
-            txtSenha.Size = new Size(100, 23);
+            txtSenha.Size = new Size(186, 23);
             txtSenha.TabIndex = 3;
             // 
             // lbl_senha
@@ -69,7 +69,7 @@
             // 
             // btn_logar
             // 
-            btn_logar.Location = new Point(180, 171);
+            btn_logar.Location = new Point(225, 171);
             btn_logar.Name = "btn_logar";
             btn_logar.Size = new Size(75, 23);
             btn_logar.TabIndex = 4;
